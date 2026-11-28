@@ -1,3 +1,3 @@
 # Git-Github
 First Lesson <br>
-Autho - Ravish Singh
+Author - Ravish Singh
